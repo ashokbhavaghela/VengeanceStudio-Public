@@ -60,9 +60,20 @@ def _resolve_asset(path_str):
     p = Path(path_str)
     if p.parent == Path('.') and (Path('media') / path_str).exists():
         return local('media', path_str)
-    resolved = (ROOT / p).resolve() if not p.is_absolute() else p.resolve()
-    check(resolved.is_file() and not resolved.is_symlink(), f'Asset must be a regular non-symlink file: {path_str}')
+    raw = p if p.is_absolute() else ROOT / p
+    check(not raw.is_symlink(), f'Asset must be a regular non-symlink file: {path_str}')
+    resolved = raw.resolve()
+    check(resolved.is_file() and resolved.is_relative_to(ROOT.resolve()),
+          f'Asset must be a file inside the Studio folder: {path_str}')
     return resolved
+
+
+def _check_sdr(info, name):
+    """Reject HDR video: this engine tags output bt709 without tone mapping."""
+    v = first(info, 'video')
+    if v:
+        check(v.get('color_transfer') not in ('arib-std-b67', 'smpte2084'),
+              f'HDR clip, convert to SDR first: {name}')
 
 
 def _easing_expr(t_var, dur, easing='cubic'):
@@ -265,7 +276,9 @@ def render_motion_timeline(job_name, mode='preview', hw='cpu', out_dir=None, for
             args += ['-t', f'{dur_s:.6f}']
         args += ['-i', str(p)]
         in_args.extend(args)
-        return idx, source_probe(p, probe)
+        info = source_probe(p, probe)
+        _check_sdr(info, path_str)
+        return idx, info
 
     # 1. Build base visual + audio stream per scene
     scene_v = []
@@ -592,13 +605,15 @@ def render_motion_timeline(job_name, mode='preview', hw='cpu', out_dir=None, for
         if kind != 'image_overlay':
             generated.append(png_p)
         oi = _add_still_input(png_p, ov_dur)
+        is_image = kind == 'image_overlay'
+        enter = ov.get('enter_anim', 'none' if is_image else 'slide_up')
         slide_px = int(round(int(ov.get('slide_px', 44)) * scale_factor))
         e_in = _easing_expr(f't-{t0:.3f}', min(0.32, ov_dur / 2.0), 'ease_out')
-        y_expr = f'{y_px}+(1-{e_in})*{slide_px}' if ov.get('enter_anim', 'slide_up') == 'slide_up' else f'{y_px}'
+        y_expr = f'{y_px}+(1-{e_in})*{slide_px}' if enter == 'slide_up' else f'{y_px}'
         scale_f = f',scale={gw}:{gh}:flags=bicubic' if kind == 'image_overlay' else ''
         fade_f = (
             f'fade=t=in:st=0:d=0.22:alpha=1,fade=t=out:st={max(0, ov_dur - 0.18):.3f}:d=0.18:alpha=1,'
-            if ov.get('fade', True) else ''
+            if ov.get('fade', not is_image) else ''
         )
         filters.append(
             f'[{oi}:v:0]format=rgba{scale_f},{fade_f}setpts=PTS+{t0:.3f}/TB[ov_sp_{ov_idx}]'
@@ -676,8 +691,8 @@ def render_motion_timeline(job_name, mode='preview', hw='cpu', out_dir=None, for
     else:
         filters.append('[a_mixed]anull[normalized]')
 
-    if audio_cfg.get('limiter') and has_real_audio:
-        limit_val = float(audio_cfg.get('limit_linear', 0.84))
+    if audio_cfg.get('limiter', True) and has_real_audio:
+        limit_val = float(audio_cfg.get('limit_linear', 0.79))
         filters.append(f'[normalized]alimiter=limit={limit_val:.3f}:level=0[limited]')
         norm_out = '[limited]'
     else:

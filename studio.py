@@ -92,7 +92,7 @@ def _read_cpu_temp():
     # Package and core sensor indices can change at boot. Use the hottest reading.
     for hw in Path('/sys/class/hwmon').glob('hwmon*'):
         try:
-            if (hw / 'name').read_text().strip() != 'coretemp':
+            if (hw / 'name').read_text().strip() not in ('coretemp', 'k10temp', 'zenpower'):
                 continue
         except OSError:
             continue
