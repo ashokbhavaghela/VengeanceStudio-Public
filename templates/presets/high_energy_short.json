@@ -1,0 +1,50 @@
+{
+  "name": "high_energy_short",
+  "description": "Dynamic bounce captions, fast smooth zoom transitions and progress bar energy",
+  "typography": {
+    "font_gu": "Noto Sans Gujarati",
+    "font_hi": "Noto Sans Devanagari",
+    "font_en": "Noto Sans",
+    "title_size": 68,
+    "subtitle_size": 36,
+    "caption_size": 60,
+    "bold": true,
+    "max_chars_per_line": 19
+  },
+  "colors": {
+    "primary": "#F43F5E",
+    "secondary": "#FACC15",
+    "accent": "#38BDF8",
+    "text": "#FFFFFF",
+    "bg": "#090D1A",
+    "caption_base": "#FFFFFF",
+    "caption_highlight": "#FACC15",
+    "caption_outline": "#000000",
+    "caption_box": "#D9090D1A"
+  },
+  "animation_intensity": {
+    "level": "high",
+    "scale_pop_pct": 118,
+    "motion_zoom_pct": 1.14,
+    "easing": "ease_out"
+  },
+  "timing": {
+    "caption_anim": "bounce",
+    "enter_ms": 90,
+    "exit_ms": 70,
+    "min_hold_s": 0.30,
+    "max_cps": 22
+  },
+  "transitions": {
+    "default_type": "zoomin",
+    "duration_s": 0.30
+  },
+  "spacing": {
+    "margin_v_pct": 0.25,
+    "margin_lr_px": 60,
+    "outline": 4.0,
+    "shadow": 2.0,
+    "border_style": 1,
+    "corner_radius": 18
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "name": "gujarati_social",
+  "description": "Tuned for Gujarati Reels/Shorts with Noto Sans Gujarati Bold, safe bottom margin and amber highlight",
+  "typography": {
+    "font_gu": "Noto Sans Gujarati",
+    "font_hi": "Noto Sans Devanagari",
+    "font_en": "Noto Sans",
+    "title_size": 60,
+    "subtitle_size": 32,
+    "caption_size": 46,
+    "bold": true,
+    "max_chars_per_line": 25
+  },
+  "colors": {
+    "primary": "#F59E0B",
+    "secondary": "#38BDF8",
+    "accent": "#FBBF24",
+    "text": "#FFFFFF",
+    "bg": "#0B1020",
+    "caption_base": "#FFFFFF",
+    "caption_highlight": "#FBBF24",
+    "caption_outline": "#070B16",
+    "caption_box": "#CC0B1020"
+  },
+  "animation_intensity": {
+    "level": "medium",
+    "scale_pop_pct": 110,
+    "motion_zoom_pct": 1.08,
+    "easing": "cubic"
+  },
+  "timing": {
+    "caption_anim": "word_highlight",
+    "enter_ms": 130,
+    "exit_ms": 90,
+    "min_hold_s": 0.35,
+    "max_cps": 19
+  },
+  "transitions": {
+    "default_type": "smoothleft",
+    "duration_s": 0.35
+  },
+  "spacing": {
+    "margin_v_pct": 0.24,
+    "margin_lr_px": 64,
+    "outline": 3.5,
+    "shadow": 1.5,
+    "border_style": 1,
+    "corner_radius": 20
+  }
+}

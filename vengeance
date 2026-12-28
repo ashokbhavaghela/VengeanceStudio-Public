@@ -1,0 +1,28 @@
+#!/bin/sh
+# Stable entry point for the project terminal, including an activated .venv.
+set -eu
+cd "$(dirname "$(readlink -f "$0")")"
+export PYTHONDONTWRITEBYTECODE=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1
+case "${1:-help}" in
+    brief) shift; exec /usr/bin/python3 -I scripts/brief.py "$@" ;;
+    integration) shift; exec /usr/bin/python3 scripts/integration.py "$@" ;;
+    safe) shift; exec /usr/bin/python3 -I -B scripts/safe_plan.py "$@" ;;
+    skills) shift; exec /usr/bin/python3 scripts/skill_plan.py "$@" ;;
+    doctor|inspect|preview|final1080) exec /usr/bin/python3 studio.py "$@" ;;
+    clean|CLEAN|Clean) shift; exec /usr/bin/python3 scripts/cleanup.py "$@" ;;
+    prompt|PROMPT) shift; exec /usr/bin/python3 scripts/edit_prompt.py "$@" ;;
+    scout) shift; exec /usr/bin/python3 scout.py "$@" ;;
+    story|beats|sync) exec /usr/bin/python3 scripts/director.py "$@" ;;
+    motion) shift; exec /usr/bin/python3 scripts/motion_engine.py "$@" ;;
+    capcut_reel|style|transcribe|analyze_av|analyze_video|longform|audio_prep|caption_fx|gfx_render|title_card)
+        tool=$1; shift; exec /usr/bin/python3 "scripts/$tool.py" "$@" ;;
+    test)
+        /usr/bin/python3 -m unittest discover -s tests -v
+        exec .venv/bin/python -m unittest discover -s tests -p rhythm_checks.py -v ;;
+    smoke) exec /usr/bin/python3 tests/smoke.py ;;
+    help|-h|--help)
+        echo "Usage: ./vengeance COMMAND [options]"
+        echo "brief prompt safe skills integration doctor inspect preview final1080 scout style capcut_reel story beats sync motion clean"
+        echo "transcribe analyze_av analyze_video longform audio_prep caption_fx gfx_render title_card test smoke" ;;
+    *) echo "Unknown command. See ./vengeance help" >&2; exit 2 ;;
+esac

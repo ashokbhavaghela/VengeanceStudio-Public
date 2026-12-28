@@ -1,0 +1,15 @@
+{
+  "preset": "gujarati_social",
+  "layout": "vertical",
+  "fps": 30,
+  "grade": {"look":"film","lut":"amber.cube"},
+  "scenes": [
+    {"source":"demo.mp4","duration":2,"fit":"pad","smooth":true,"speed_ramp":[[0,0.5],[1,1.5],[2,1]]},
+    {"source":"demo.mp4","start":2,"duration":2,"speed":0.5,"fit":"pad","transition_in":{"type":"fade","duration":0.3}}
+  ],
+  "overlays": [
+    {"type":"chapter","value":"01","title":"રંગ અને ગતિ","detail":"પ્રથમ દૃશ્ય","start":0,"end":1.8,"y":0.20},
+    {"type":"quote","title":"દરેક દૃશ્ય એક વાર્તા કહે છે.","detail":"વેન્જન્સ સ્ટુડિયો","start":1.9,"end":3.7,"y":0.20},
+    {"type":"metric","value":75,"title":"પ્રગતિ","detail":"વિડિયો સંપાદન","start":1.8,"end":3.7,"y":0.76}
+  ]
+}

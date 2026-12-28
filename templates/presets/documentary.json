@@ -1,0 +1,50 @@
+{
+  "name": "documentary",
+  "description": "Measured Ken Burns pan-and-zoom, location lower thirds, calm readable captions",
+  "typography": {
+    "font_gu": "Noto Serif Gujarati",
+    "font_hi": "Noto Serif Devanagari",
+    "font_en": "Noto Sans",
+    "title_size": 60,
+    "subtitle_size": 32,
+    "caption_size": 50,
+    "bold": false,
+    "max_chars_per_line": 26
+  },
+  "colors": {
+    "primary": "#D97706",
+    "secondary": "#E5E7EB",
+    "accent": "#F3F4F6",
+    "text": "#F9FAFB",
+    "bg": "#111827",
+    "caption_base": "#F9FAFB",
+    "caption_highlight": "#FCD34D",
+    "caption_outline": "#030712",
+    "caption_box": "#99030712"
+  },
+  "animation_intensity": {
+    "level": "subtle",
+    "scale_pop_pct": 103,
+    "motion_zoom_pct": 1.09,
+    "easing": "cubic"
+  },
+  "timing": {
+    "caption_anim": "fade",
+    "enter_ms": 240,
+    "exit_ms": 200,
+    "min_hold_s": 0.50,
+    "max_cps": 16
+  },
+  "transitions": {
+    "default_type": "dissolve",
+    "duration_s": 0.50
+  },
+  "spacing": {
+    "margin_v_pct": 0.20,
+    "margin_lr_px": 76,
+    "outline": 2.5,
+    "shadow": 1.2,
+    "border_style": 3,
+    "corner_radius": 10
+  }
+}

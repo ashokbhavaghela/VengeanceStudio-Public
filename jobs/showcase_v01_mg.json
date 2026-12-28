@@ -1,0 +1,220 @@
+{
+  "preset": "gujarati_social",
+  "layout": "vertical",
+  "fps": 30,
+  "duration": 20.0,
+  "scenes": [
+    {
+      "id": "intro_brand",
+      "type": "title_card",
+      "preset": "gujarati_social",
+      "title": "VENGEANCE STUDIO 2.0",
+      "subtitle": "ગુજરાતી રીલ્સ અને મોશન ગ્રાફિક્સ એન્જિન",
+      "badge": "OFFLINE • 8GB OPTIMIZED",
+      "duration": 4.4,
+      "camera": {
+        "zoom_start": 1.06,
+        "zoom_end": 1.0,
+        "easing": "cubic"
+      }
+    },
+    {
+      "id": "gujarati_presenter",
+      "source": "assets/showcase/presenter_single.jpg",
+      "duration": 4.4,
+      "fit": "crop",
+      "x": 0.77,
+      "y": 0.28,
+      "transition_in": {
+        "type": "dissolve",
+        "duration": 0.4
+      },
+      "camera": {
+        "zoom_start": 1.0,
+        "zoom_end": 1.11,
+        "pan_x_start": 0.80,
+        "pan_x_end": 0.72,
+        "easing": "cubic"
+      }
+    },
+    {
+      "id": "edu_broll_graphics",
+      "source": "assets/showcase/studio_desk_broll.jpg",
+      "duration": 4.4,
+      "fit": "crop",
+      "x": 0.56,
+      "y": 0.45,
+      "transition_in": {
+        "type": "smoothleft",
+        "duration": 0.4
+      },
+      "camera": {
+        "zoom_start": 1.09,
+        "zoom_end": 1.0,
+        "pan_x_start": 0.62,
+        "pan_x_end": 0.48,
+        "easing": "ease_out"
+      }
+    },
+    {
+      "id": "split_pip_composite",
+      "source": "assets/showcase/podcast_two.jpg",
+      "source2": "assets/showcase/studio_desk_broll.jpg",
+      "duration": 4.4,
+      "fit": "split_v",
+      "split1_fit": "blur_pad",
+      "split2_fit": "crop",
+      "transition_in": {
+        "type": "zoomin",
+        "duration": 0.4
+      },
+      "pip": {
+        "source": "assets/showcase/presenter_single.jpg",
+        "rel_start": 0.4,
+        "rel_end": 4.1,
+        "x": 0.60,
+        "y": 0.52,
+        "w_frac": 0.34,
+        "aspect": 1.05,
+        "radius": 28
+      }
+    },
+    {
+      "id": "outro_cta",
+      "type": "title_card",
+      "preset": "gujarati_social",
+      "title": "VENGEANCE STUDIO 2.0",
+      "subtitle": "ગુજરાતીમાં સર્જન માટે તૈયાર છો?",
+      "badge": "LOCAL • PRIVATE • ₹0",
+      "duration": 4.0,
+      "transition_in": {
+        "type": "fadeblack",
+        "duration": 0.4
+      },
+      "camera": {
+        "zoom_start": 1.0,
+        "zoom_end": 1.05,
+        "easing": "cubic"
+      }
+    }
+  ],
+  "overlays": [
+    {
+      "type": "progress_bar",
+      "start": 0.0,
+      "end": 20.0,
+      "height": 10,
+      "position": "top",
+      "color": "#F59E0B"
+    },
+    {
+      "type": "lower_third",
+      "preset": "gujarati_social",
+      "title": "અશોકસિંહ • ક્રિએટિવ સ્ટુડિયો",
+      "subtitle": "ગુજરાતી દૃશ્ય અને સ્ટોરી એડિટિંગ",
+      "start": 4.3,
+      "end": 7.7,
+      "x": 0.5,
+      "y": 0.57,
+      "width": 920,
+      "height": 170,
+      "enter_anim": "slide_up"
+    },
+    {
+      "type": "counter",
+      "preset": "educational",
+      "start_val": 0,
+      "end_val": 100,
+      "suffix": "%",
+      "label": "સંપૂર્ણ સ્થાનિક અને સુરક્ષિત",
+      "start": 8.2,
+      "end": 11.7,
+      "count_duration": 2.0,
+      "easing": "cubic",
+      "x": 0.5,
+      "y": 0.22,
+      "width": 440,
+      "height": 164
+    },
+    {
+      "type": "callout",
+      "preset": "educational",
+      "tag": "8GB RAM",
+      "text": "કેશ્ડ સ્પ્રાઇટ્સ અને સ્મૂથ મોશન",
+      "start": 8.5,
+      "end": 11.6,
+      "x": 0.5,
+      "y": 0.39,
+      "width": 680,
+      "height": 116,
+      "enter_anim": "slide_up"
+    },
+    {
+      "type": "callout",
+      "preset": "podcast",
+      "tag": "લેઆઉટ",
+      "text": "સ્પ્લિટ-સ્ક્રીન અને રાઉન્ડેડ PiP",
+      "start": 12.4,
+      "end": 15.6,
+      "x": 0.27,
+      "y": 0.56,
+      "width": 490,
+      "height": 112,
+      "enter_anim": "slide_up"
+    },
+    {
+      "type": "cta_badge",
+      "preset": "gujarati_social",
+      "text": "ફોલો અને સબ્સ્ક્રાઇબ કરો",
+      "start": 16.7,
+      "end": 19.7,
+      "x": 0.5,
+      "y": 0.74,
+      "width": 640,
+      "height": 112,
+      "enter_anim": "slide_up"
+    }
+  ],
+  "captions": {
+    "animation": "word_highlight",
+    "events": [
+      {
+        "start": 4.2,
+        "end": 7.8,
+        "text": "ગુજરાતી દૃશ્ય, ક્ષેત્ર અને જ્ઞાનની સ્પષ્ટ રજૂઆત",
+        "timing_source": "curated_showcase_cue"
+      },
+      {
+        "start": 8.2,
+        "end": 11.7,
+        "text": "ઝડપી, સ્મૂથ અને સંપૂર્ણ સ્થાનિક વિડિયો",
+        "timing_source": "curated_showcase_cue"
+      },
+      {
+        "start": 12.3,
+        "end": 15.6,
+        "text": "हिन्दी शिक्षा और विज्ञान • B-Roll અને PiP",
+        "timing_source": "curated_showcase_cue"
+      }
+    ]
+  },
+  "audio": {
+    "music": {
+      "file": "assets/showcase/showcase_music.wav",
+      "volume_db": -3.0,
+      "fade_in": 0.5,
+      "fade_out": 1.2,
+      "loop": false
+    },
+    "sfx": [
+      {"file": "assets/showcase/sfx_whoosh.wav", "at": 3.85, "volume_db": -10.0},
+      {"file": "assets/showcase/sfx_pop.wav", "at": 4.30, "volume_db": -9.0},
+      {"file": "assets/showcase/sfx_whoosh.wav", "at": 7.85, "volume_db": -10.0},
+      {"file": "assets/showcase/sfx_pop.wav", "at": 8.50, "volume_db": -9.0},
+      {"file": "assets/showcase/sfx_whoosh.wav", "at": 11.85, "volume_db": -10.0},
+      {"file": "assets/showcase/sfx_whoosh.wav", "at": 15.85, "volume_db": -10.0},
+      {"file": "assets/showcase/sfx_pop.wav", "at": 16.70, "volume_db": -9.0}
+    ],
+    "loudnorm": true
+  }
+}

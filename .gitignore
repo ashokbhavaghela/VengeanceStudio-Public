@@ -1,0 +1,26 @@
+media/
+out/
+jobs/
+__pycache__/
+
+originals/
+assets/
+proxies/
+analysis/
+previews/
+exports/
+backups/
+temp/
+.venv/
+tools/
+
+# Private reference footage and learned editing profiles
+/references/
+/style_library/
+
+.aws/
+.codex/
+.env*
+*.pem
+*.key
+integrations/

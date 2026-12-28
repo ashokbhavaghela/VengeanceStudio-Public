@@ -1,0 +1,50 @@
+{
+  "name": "cinematic",
+  "description": "Dramatic dark contrast, slow cubic camera push, fade-to-black transitions",
+  "typography": {
+    "font_gu": "Noto Serif Gujarati",
+    "font_hi": "Noto Serif Devanagari",
+    "font_en": "Noto Sans",
+    "title_size": 64,
+    "subtitle_size": 32,
+    "caption_size": 48,
+    "bold": true,
+    "max_chars_per_line": 26
+  },
+  "colors": {
+    "primary": "#F59E0B",
+    "secondary": "#CBD5E1",
+    "accent": "#FDE68A",
+    "text": "#F8FAFC",
+    "bg": "#090B10",
+    "caption_base": "#F1F5F9",
+    "caption_highlight": "#FBBF24",
+    "caption_outline": "#000000",
+    "caption_box": "#80000000"
+  },
+  "animation_intensity": {
+    "level": "subtle",
+    "scale_pop_pct": 104,
+    "motion_zoom_pct": 1.10,
+    "easing": "cubic"
+  },
+  "timing": {
+    "caption_anim": "fade",
+    "enter_ms": 280,
+    "exit_ms": 220,
+    "min_hold_s": 0.55,
+    "max_cps": 16
+  },
+  "transitions": {
+    "default_type": "fadeblack",
+    "duration_s": 0.55
+  },
+  "spacing": {
+    "margin_v_pct": 0.20,
+    "margin_lr_px": 80,
+    "outline": 2.5,
+    "shadow": 1.5,
+    "border_style": 1,
+    "corner_radius": 12
+  }
+}

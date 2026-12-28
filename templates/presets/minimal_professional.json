@@ -1,0 +1,50 @@
+{
+  "name": "minimal_professional",
+  "description": "Clean modern typography, subtle cubic easing, low clutter",
+  "typography": {
+    "font_gu": "Noto Sans Gujarati",
+    "font_hi": "Noto Sans Devanagari",
+    "font_en": "Noto Sans",
+    "title_size": 62,
+    "subtitle_size": 34,
+    "caption_size": 52,
+    "bold": true,
+    "max_chars_per_line": 24
+  },
+  "colors": {
+    "primary": "#38BDF8",
+    "secondary": "#E2E8F0",
+    "accent": "#F8FAFC",
+    "text": "#F8FAFC",
+    "bg": "#0F172A",
+    "caption_base": "#E2E8F0",
+    "caption_highlight": "#38BDF8",
+    "caption_outline": "#020617",
+    "caption_box": "#B30F172A"
+  },
+  "animation_intensity": {
+    "level": "subtle",
+    "scale_pop_pct": 106,
+    "motion_zoom_pct": 1.07,
+    "easing": "cubic"
+  },
+  "timing": {
+    "caption_anim": "fade",
+    "enter_ms": 200,
+    "exit_ms": 150,
+    "min_hold_s": 0.45,
+    "max_cps": 18
+  },
+  "transitions": {
+    "default_type": "dissolve",
+    "duration_s": 0.4
+  },
+  "spacing": {
+    "margin_v_pct": 0.22,
+    "margin_lr_px": 72,
+    "outline": 2.5,
+    "shadow": 1.0,
+    "border_style": 1,
+    "corner_radius": 18
+  }
+}

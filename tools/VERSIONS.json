@@ -1,0 +1,41 @@
+{
+  "recorded_at": "2026-12-15T22:05:00+05:30",
+  "os": "Linux Mint 22.3 (Zena / Ubuntu 24.04 Noble)",
+  "python_venv": {
+    "path": ".venv",
+    "python_version": "3.12.3",
+    "packages": {
+      "scenedetect-headless": "0.7.4",
+      "opencv-python-headless": "5.1.0.95",
+      "numpy": "2.5.5",
+      "click": "8.5.1",
+      "platformdirs": "4.15.1",
+      "tqdm": "4.70.1"
+    },
+    "disk_usage": "258 MB"
+  },
+  "whisper_cpp": {
+    "source": "https://github.com/ggml-org/whisper.cpp",
+    "version": "1.9.6-dev (commit c331e9c)",
+    "backend": "CPU + OpenBLAS 0.3.26 (-march=native, max 2 build jobs)",
+    "binary": "tools/whisper.cpp/build/bin/whisper-cli",
+    "disk_usage": "74 MB"
+  },
+  "models": {
+    "ggml-small-q5_1.bin": {
+      "source": "https://huggingface.co/ggerganov/whisper.cpp/resolve/main/ggml-small-q5_1.bin",
+      "size_bytes": 190085487,
+      "sha256": "ae85e4a935d7a567bd102fe55afc16bb595bdb618e11b2fc7591bc08120411bb"
+    },
+    "face_detection_yunet_2023mar.onnx": {
+      "source": "https://github.com/opencv/opencv_zoo/raw/main/models/face_detection_yunet/face_detection_yunet_2023mar.onnx",
+      "size_bytes": 232589,
+      "sha256": "8f2383e4dd3cfbb4553ea8718107fc0423210dc964f9f4280604804ed2552fa4"
+    },
+    "disk_usage": "182 MB"
+  },
+  "system_ffmpeg_fallback": {
+    "ffmpeg": "6.1.1-3ubuntu5",
+    "filters": ["scdet", "silencedetect", "blackdetect", "freezedetect", "ebur128"]
+  }
+}

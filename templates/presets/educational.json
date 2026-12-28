@@ -1,0 +1,50 @@
+{
+  "name": "educational",
+  "description": "High-legibility box captions, callouts, counters and steady instructional pacing",
+  "typography": {
+    "font_gu": "Noto Sans Gujarati",
+    "font_hi": "Noto Sans Devanagari",
+    "font_en": "Noto Sans",
+    "title_size": 58,
+    "subtitle_size": 34,
+    "caption_size": 54,
+    "bold": true,
+    "max_chars_per_line": 24
+  },
+  "colors": {
+    "primary": "#22D3EE",
+    "secondary": "#E0F2FE",
+    "accent": "#10B981",
+    "text": "#FFFFFF",
+    "bg": "#0C1829",
+    "caption_base": "#FFFFFF",
+    "caption_highlight": "#22D3EE",
+    "caption_outline": "#082F49",
+    "caption_box": "#CC0B1324"
+  },
+  "animation_intensity": {
+    "level": "medium",
+    "scale_pop_pct": 110,
+    "motion_zoom_pct": 1.08,
+    "easing": "ease_out"
+  },
+  "timing": {
+    "caption_anim": "word_highlight",
+    "enter_ms": 140,
+    "exit_ms": 100,
+    "min_hold_s": 0.40,
+    "max_cps": 19
+  },
+  "transitions": {
+    "default_type": "smoothleft",
+    "duration_s": 0.35
+  },
+  "spacing": {
+    "margin_v_pct": 0.23,
+    "margin_lr_px": 68,
+    "outline": 3.0,
+    "shadow": 1.0,
+    "border_style": 3,
+    "corner_radius": 16
+  }
+}

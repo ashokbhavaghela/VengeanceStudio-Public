@@ -1,0 +1,50 @@
+{
+  "name": "gaming",
+  "description": "High-contrast neon accents, punchy pop captions, HUD-safe upper/lower offsets",
+  "typography": {
+    "font_gu": "Noto Sans Gujarati",
+    "font_hi": "Noto Sans Devanagari",
+    "font_en": "Noto Sans",
+    "title_size": 64,
+    "subtitle_size": 34,
+    "caption_size": 58,
+    "bold": true,
+    "max_chars_per_line": 20
+  },
+  "colors": {
+    "primary": "#A855F7",
+    "secondary": "#22D3EE",
+    "accent": "#34D399",
+    "text": "#FFFFFF",
+    "bg": "#090714",
+    "caption_base": "#FFFFFF",
+    "caption_highlight": "#34D399",
+    "caption_outline": "#000000",
+    "caption_box": "#CC090714"
+  },
+  "animation_intensity": {
+    "level": "high",
+    "scale_pop_pct": 116,
+    "motion_zoom_pct": 1.12,
+    "easing": "ease_out"
+  },
+  "timing": {
+    "caption_anim": "pop",
+    "enter_ms": 90,
+    "exit_ms": 80,
+    "min_hold_s": 0.30,
+    "max_cps": 22
+  },
+  "transitions": {
+    "default_type": "slideleft",
+    "duration_s": 0.28
+  },
+  "spacing": {
+    "margin_v_pct": 0.24,
+    "margin_lr_px": 60,
+    "outline": 4.0,
+    "shadow": 2.0,
+    "border_style": 1,
+    "corner_radius": 14
+  }
+}

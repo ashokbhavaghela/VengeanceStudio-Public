@@ -1,0 +1,50 @@
+{
+  "name": "podcast",
+  "description": "Conversational clarity, speaker lower thirds and warm highlight captions",
+  "typography": {
+    "font_gu": "Noto Sans Gujarati",
+    "font_hi": "Noto Sans Devanagari",
+    "font_en": "Noto Sans",
+    "title_size": 56,
+    "subtitle_size": 32,
+    "caption_size": 54,
+    "bold": true,
+    "max_chars_per_line": 23
+  },
+  "colors": {
+    "primary": "#FB923C",
+    "secondary": "#FED7AA",
+    "accent": "#FBBF24",
+    "text": "#FFFBEB",
+    "bg": "#18121E",
+    "caption_base": "#FFFFFF",
+    "caption_highlight": "#FBBF24",
+    "caption_outline": "#111827",
+    "caption_box": "#BF111827"
+  },
+  "animation_intensity": {
+    "level": "medium",
+    "scale_pop_pct": 108,
+    "motion_zoom_pct": 1.05,
+    "easing": "cubic"
+  },
+  "timing": {
+    "caption_anim": "karaoke",
+    "enter_ms": 120,
+    "exit_ms": 100,
+    "min_hold_s": 0.35,
+    "max_cps": 20
+  },
+  "transitions": {
+    "default_type": "dissolve",
+    "duration_s": 0.35
+  },
+  "spacing": {
+    "margin_v_pct": 0.22,
+    "margin_lr_px": 64,
+    "outline": 3.0,
+    "shadow": 1.2,
+    "border_style": 1,
+    "corner_radius": 20
+  }
+}

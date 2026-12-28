@@ -1,0 +1,50 @@
+{
+  "name": "product_advertisement",
+  "description": "Crisp feature callouts, animated value counters, CTA badges and clean reveals",
+  "typography": {
+    "font_gu": "Noto Sans Gujarati",
+    "font_hi": "Noto Sans Devanagari",
+    "font_en": "Noto Sans",
+    "title_size": 66,
+    "subtitle_size": 34,
+    "caption_size": 54,
+    "bold": true,
+    "max_chars_per_line": 22
+  },
+  "colors": {
+    "primary": "#F59E0B",
+    "secondary": "#FEF3C7",
+    "accent": "#10B981",
+    "text": "#FFFFFF",
+    "bg": "#0B1020",
+    "caption_base": "#FFFFFF",
+    "caption_highlight": "#F59E0B",
+    "caption_outline": "#0B1020",
+    "caption_box": "#CC0B1020"
+  },
+  "animation_intensity": {
+    "level": "medium",
+    "scale_pop_pct": 112,
+    "motion_zoom_pct": 1.10,
+    "easing": "cubic"
+  },
+  "timing": {
+    "caption_anim": "slide",
+    "enter_ms": 140,
+    "exit_ms": 110,
+    "min_hold_s": 0.40,
+    "max_cps": 18
+  },
+  "transitions": {
+    "default_type": "smoothright",
+    "duration_s": 0.35
+  },
+  "spacing": {
+    "margin_v_pct": 0.22,
+    "margin_lr_px": 68,
+    "outline": 3.0,
+    "shadow": 1.5,
+    "border_style": 1,
+    "corner_radius": 22
+  }
+}
